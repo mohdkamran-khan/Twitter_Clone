@@ -3,10 +3,6 @@
 A Twitter-inspired fully responsive frontend social media application built with React, Tailwind CSS, and mock API support.
 This project features posting tweets, liking posts, light/dark mode toggle, search feature, trending hashtags sidebar, profile customization and client-side navigation.
 
-## 🌐 Deployment (GitHub Pages)
-
-Project is deployed at: 
-
 ## 📸 Screenshots
 <img width="2596" height="3400" alt="twitter_home_dark" src="https://github.com/user-attachments/assets/3490b176-64ac-43f5-9f9b-c7c67c6439c1" />
 <img width="2596" height="3400" alt="twitter_home_light" src="https://github.com/user-attachments/assets/81845d5a-85cd-4456-86dc-d18e097011fa" />
